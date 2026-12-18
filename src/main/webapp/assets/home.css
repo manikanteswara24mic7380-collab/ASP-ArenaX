@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;background:#0e0f14;color:#f6f6fb;font:15px/1.5 system-ui,sans-serif}
+header{border-bottom:1px solid #292932;background:#15151c}
+nav,main{width:min(1060px,92%);margin:auto}
+nav,#schedule{display:flex;align-items:center;gap:28px}
+nav{height:68px}nav strong{font:bold italic 24px Arial;letter-spacing:-1px}
+i{color:#af8aff}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+small{display:block;color:#a9aabb;font-size:13px}nav small,#schedule small{margin-left:auto}
+section{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#24193d 25%,#5731b1 80%,#a779ff);padding:36px;margin:30px 0;border-radius:12px}
+section:after{content:"X";position:absolute;right:8%;top:48%;transform:translateY(-50%) skew(-14deg);font:1000 360px Arial;color:#170f35;z-index:-1;text-shadow:12px 0 #ff4765,30px 0 #b294ff}
+span{font:bold 12px monospace;letter-spacing:1.5px;color:#dabfff}
+h1{font-size:clamp(35px,5vw,62px);letter-spacing:-.055em;margin:7px 0 0;line-height:1.15}
+p{margin:10px 0 24px;color:#e0daed}
+.action,button{display:inline-block;border-radius:6px;font-weight:600}
+.action{background:white;color:#281649;padding:10px 17px}
+h2{font-size:22px;letter-spacing:-.6px;margin:0}
+form{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0}
+button{background:#191a22;border:1px solid #32343f;color:#cccdda;padding:8px 14px;cursor:pointer}
+button:hover,button[aria-pressed]{background:#392862;color:white;border-color:#9370ea}
+article{display:grid;grid-template-columns:46px 2fr 1fr 1fr;align-items:center;gap:16px;padding:16px 12px;border-top:1px solid #2b2c36}
+article div:last-child{text-align:right}b{background:#462331;color:#ff8e9d;text-align:center;line-height:44px;border-radius:9px}
+article:nth-of-type(2) b{background:#493521;color:#ffce83}
+article:nth-of-type(3) b{background:#21344a;color:#87c7ff}
+aside{margin:20px 0 44px;padding:18px;background:#191a22;color:#c5c6d0;border-left:3px solid #9770ff}aside span{margin-right:12px}
+@media(max-width:800px){section:after{opacity:.22;right:-45px}section{padding:24px}nav small{display:none}nav{gap:18px}#schedule{display:block}article{font-size:13px;grid-template-columns:1.4fr 1fr .8fr;padding:14px 0;gap:4px}b{display:none}small{font-size:12px}button{padding:8px}}
